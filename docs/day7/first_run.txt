@@ -1,0 +1,2 @@
+GET / -> 404
+playwright._impl._errors.TimeoutError: Page.click: Timeout 3400ms exceeded.
