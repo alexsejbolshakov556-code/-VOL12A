@@ -1,0 +1,19 @@
+PASS 01 empty history
+PASS 02 32 + 18
+PASS 03 50 - 73
+PASS 04 7,5 * 4
+PASS 05 144 / 12
+PASS 06 reject ('144', '/', '0')
+PASS 07 reject ('', '+', '2')
+PASS 08 reject ('1..2', '+', '3')
+PASS 09 reject ('12345678901234567', '+', '1')
+PASS 10 restart
+PASS 11 edit
+PASS 12 invalid index
+PASS 13 delete
+PASS 14 reject malformed history
+PASS 15 reject wrong saved result
+PASS 16 recover interrupted save
+PASS 17 write failure keeps history
+PASS 18 history limit
+PASSED 18
