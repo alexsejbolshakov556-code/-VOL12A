@@ -1,0 +1,7 @@
+*.ppu
+*.o
+*.exe
+/PocketCalc
+/checks
+history.txt*
+*.bak
