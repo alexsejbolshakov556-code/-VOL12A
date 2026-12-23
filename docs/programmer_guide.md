@@ -1,4 +1,4 @@
-# Сборка
+Сборка
 
 Из корня проекта с установленным Free Pascal 3.2.2 и FCL-Web выполните fpc -Fusrc -FE. src/VOL12A.lpr и fpc -Fusrc -FE. tests/checks.pas. В Windows запустите checks.exe, в Linux ./checks. Ожидается PASSED 12. Сервер ищет assets рядом с исполняемым файлом. Для изменения ограничения истории отредактируйте src/history.pas и пересоберите программу.
 

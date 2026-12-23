@@ -1,4 +1,4 @@
-# Структура функций
+Структура функций
 
 Браузер отправляет POST /calc с командой, числами и знаком. Сервер VOL12A.lpr передаёт поля функции History.Process. Для добавления и изменения вызывается Core.Expression. ParseNumber проверяет запись чисел, Calculate выполняет операцию, Display формирует текст результата.
 ~~~mermaid
@@ -11,7 +11,7 @@ flowchart TD
  E --> C[Calculate]
  E --> D[Display]
 ~~~
-## Вычисление
+Вычисление
 ~~~mermaid
 sequenceDiagram
  participant U as Браузер
@@ -29,7 +29,7 @@ sequenceDiagram
  H-->>U: HTTP 400
  end
 ~~~
-## Редактирование
+Редактирование
 ~~~mermaid
 sequenceDiagram
  participant U as Браузер
