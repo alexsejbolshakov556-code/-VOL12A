@@ -1,7 +1,7 @@
 *.ppu
 *.o
 *.exe
-/PocketCalc
+/VOL12A
 /checks
 history.txt*
 *.bak

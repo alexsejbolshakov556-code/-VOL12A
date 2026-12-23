@@ -2,11 +2,11 @@
 import pathlib, subprocess, sys, time, urllib.parse, urllib.request, urllib.error, tempfile, shutil
 base=pathlib.Path(sys.argv[1]).resolve(); n=0
 with tempfile.TemporaryDirectory() as tmp:
-    folder=pathlib.Path(tmp); shutil.copy2(base/'PocketCalc',folder/'PocketCalc');shutil.copytree(base/'assets',folder/'assets')
+    folder=pathlib.Path(tmp); shutil.copy2(base/'VOL12A',folder/'VOL12A');shutil.copytree(base/'assets',folder/'assets')
     url='http://127.0.0.1:18639/'
     def start():
         global proc
-        proc=subprocess.Popen([str(folder/'PocketCalc'),'--no-browser'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        proc=subprocess.Popen([str(folder/'VOL12A'),'--no-browser'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         for _ in range(50):
             try:
                 with urllib.request.urlopen(url,timeout=.3) as r:

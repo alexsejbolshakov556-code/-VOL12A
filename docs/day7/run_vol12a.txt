@@ -1,0 +1,20 @@
+Калькулятор VOL.12А | http://127.0.0.1:18639/
+Keep this window open. Press Ctrl+C to stop.
+Калькулятор VOL.12А | http://127.0.0.1:18639/
+Keep this window open. Press Ctrl+C to stop.
+PASS True
+50 
+PASS True
+-23 
+PASS True
+30 
+PASS True
+12 
+PASS True
+PASS True
+PASS True
+PASS True
+PASS True
+PASS True
+PASS True
+PASS True

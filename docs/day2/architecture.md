@@ -1,9 +1,9 @@
 # Структура функций
 
-Браузер отправляет POST /calc с командой, числами и знаком. Сервер PocketCalc.lpr передаёт поля функции History.Process. Для добавления и изменения вызывается Core.Expression. ParseNumber проверяет запись чисел, Calculate выполняет операцию, Display формирует текст результата.
+Браузер отправляет POST /calc с командой, числами и знаком. Сервер VOL12A.lpr передаёт поля функции History.Process. Для добавления и изменения вызывается Core.Expression. ParseNumber проверяет запись чисел, Calculate выполняет операцию, Display формирует текст результата.
 ~~~mermaid
 flowchart TD
- UI[assets/index.html] --> Server[PocketCalc.HandleRequest]
+ UI[assets/index.html] --> Server[TDashboard.HandleRequest]
  Server --> H[History.Process]
  H --> F[history.txt]
  H --> E[Core.Expression]

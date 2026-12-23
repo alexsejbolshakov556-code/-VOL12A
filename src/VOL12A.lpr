@@ -1,4 +1,4 @@
-program PocketCalc;
+program VOL12A;
 {$mode objfpc}{$H+}{$codepage utf8}
 
 uses
@@ -64,7 +64,7 @@ begin
   if BrowserOpened then Exit;
   BrowserOpened:=True;
   URL:='http://127.0.0.1:'+IntToStr(Port)+'/';
-  Writeln('PocketCalc | ',URL);
+  Writeln('Калькулятор VOL.12А | ',URL);
   Writeln('Keep this window open. Press Ctrl+C to stop.');
   Flush(Output);
   {$ifdef windows}
@@ -111,7 +111,7 @@ begin
   except
     on E: Exception do
     begin
-      WriteLn('PocketCalc: ',E.Message);
+      WriteLn('Калькулятор VOL.12А: ',E.Message);
       WriteLn('Check files, folder permissions and port 18639. Press Enter.');
       ReadLn;
       Halt(1);
