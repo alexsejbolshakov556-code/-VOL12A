@@ -5,3 +5,5 @@
 /checks
 history.txt*
 *.bak
+!/Windows/VOL12A.exe
+!/Windows/checks.exe
